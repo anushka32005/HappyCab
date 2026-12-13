@@ -30,7 +30,7 @@ const Navbar = () => {
           {/* Logo */}
           <div className="flex items-center">
             <a href="#" className={`text-2xl font-bold tracking-tighter ${isScrolled ? 'text-primary' : 'text-white'}`}>
-              Happy <span className={isScrolled ? 'text-secondary' : 'text-accent'}>Cab</span>
+              Ride <span className={isScrolled ? 'text-secondary' : 'text-accent'}>Sure</span>
             </a>
           </div>
 
@@ -46,7 +46,7 @@ const Navbar = () => {
               </a>
             ))}
             {showPhone ? (
-              <a href="tel:+918740884974" className="flex items-center gap-2 bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors shadow-md">
+              <a href="tel:+919773860537" className="flex items-center gap-2 bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors shadow-md">
                 <PhoneCall size={18} />
                 +91 8740 884974
               </a>
@@ -86,7 +86,7 @@ const Navbar = () => {
             ))}
             <div className="pt-4 px-3">
               {showPhone ? (
-                <a href="tel:+918740884974" className="flex items-center justify-center gap-2 bg-primary text-white px-5 py-3 rounded-md font-bold w-full">
+                <a href="tel:+919773860537" className="flex items-center justify-center gap-2 bg-primary text-white px-5 py-3 rounded-md font-bold w-full">
                   <PhoneCall size={20} />
                   +91 8740 884974
                 </a>

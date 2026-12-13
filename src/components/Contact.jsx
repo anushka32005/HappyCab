@@ -8,7 +8,7 @@ const Contact = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h4 className="text-primary font-bold tracking-wider uppercase text-sm mb-2">Get In Touch</h4>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Contact Happy Cab</h2>
+          <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Contact RideSure Cab</h2>
           <p className="text-gray-600 text-lg">Need a ride or have a question? We're available 24/7 to assist you with your booking.</p>
         </div>
 
@@ -37,7 +37,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-xl mb-1">Phone Numbers</h4>
-                  <p className="text-gray-300">+91 8740 884974<br/>+91 9468 784024</p>
+                  <p className="text-gray-300">+91 8740 884974<br/>919773860537</p>
                 </div>
               </div>
 
@@ -63,7 +63,7 @@ const Contact = () => {
             </div>
 
             <div className="mt-12 relative z-10">
-              <a href="https://wa.me/918740884974" target="_blank" rel="noreferrer" className="inline-block w-full text-center bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl font-bold text-lg transition-colors shadow-lg shadow-green-500/30">
+              <a href="https://wa.me/919773860537" target="_blank" rel="noreferrer" className="inline-block w-full text-center bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl font-bold text-lg transition-colors shadow-lg shadow-green-500/30">
                 Chat on WhatsApp
               </a>
             </div>

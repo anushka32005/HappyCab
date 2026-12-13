@@ -10,7 +10,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <a href="#" className="text-2xl font-bold tracking-tighter text-white block mb-6">
-              Happy <span className="text-primary">Cab</span>
+              Ride <span className="text-primary">Sure</span>
             </a>
             <p className="mb-6 leading-relaxed">
               Premium, safe, and reliable taxi service in Kota, Rajasthan. Over 32 years of experience providing the best travel solutions.
@@ -63,7 +63,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-primary shrink-0" size={20} />
-                <span>+91 8740 884974 / +91 9468 784024</span>
+                <span>+91 8740 884974 / 919773860537</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-primary shrink-0" size={20} />
@@ -75,7 +75,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Happy Cab. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} RideSure Cab. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

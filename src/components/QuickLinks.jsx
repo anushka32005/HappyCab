@@ -8,7 +8,7 @@ const QuickLinks = () => {
   const handleShare = () => {
     if (navigator.share) {
       navigator.share({
-        title: 'Happy Cab',
+        title: 'RideSure Cab',
         text: 'Best taxi service in Kota, Rajasthan.',
         url: window.location.href,
       }).catch(console.error);
@@ -26,11 +26,11 @@ const QuickLinks = () => {
     { 
       name: showPhone ? '+91 8740 884974' : 'Call Now', 
       icon: <PhoneCall size={24} />, 
-      ...(showPhone ? { href: 'tel:+918740884974' } : { onClick: () => setShowPhone(true) }),
+      ...(showPhone ? { href: 'tel:+919773860537' } : { onClick: () => setShowPhone(true) }),
       color: 'text-green-500', 
       bg: 'bg-green-50' 
     },
-    { name: 'WhatsApp', icon: <MessageCircle size={24} />, href: 'https://wa.me/918740884974', color: 'text-emerald-500', bg: 'bg-emerald-50' },
+    { name: 'WhatsApp', icon: <MessageCircle size={24} />, href: 'https://wa.me/919773860537', color: 'text-emerald-500', bg: 'bg-emerald-50' },
     { name: 'Direction', icon: <Navigation size={24} />, href: 'https://maps.google.com/?q=2-CH-31,+Vigyan+Nagar,+Kota,+Rajasthan', color: 'text-red-500', bg: 'bg-red-50' },
     { name: 'Share', icon: <Share2 size={24} />, onClick: handleShare, color: 'text-cyan-500', bg: 'bg-cyan-50' },
   ];

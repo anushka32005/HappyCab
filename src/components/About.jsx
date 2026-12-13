@@ -41,7 +41,7 @@ const About = () => {
             <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
               <img 
                 src="https://images.unsplash.com/photo-1511527844068-006b95d162c2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                alt="About Happy Cab" 
+                alt="About RideSure Cab" 
                 className="w-full h-[500px] object-cover"
               />
             </div>
@@ -60,12 +60,12 @@ const About = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h4 className="text-primary font-bold tracking-wider uppercase text-sm mb-2">About Happy Cab</h4>
+            <h4 className="text-primary font-bold tracking-wider uppercase text-sm mb-2">About RideSure Cab</h4>
             <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6 leading-tight">
               Your Most Trusted Travel Partner in Rajasthan
             </h2>
             <p className="text-gray-600 mb-8 text-lg leading-relaxed">
-              Based at 2-CH-31, Vigyan Nagar, Kota, Happy Cab has been setting the standard for premium taxi rentals for over three decades. Whether you need a quick local drop or a comfortable outstation journey, we provide reliable, transparent, and top-tier services.
+              Based at 2-CH-31, Vigyan Nagar, Kota, RideSure Cab has been setting the standard for premium taxi rentals for over three decades. Whether you need a quick local drop or a comfortable outstation journey, we provide reliable, transparent, and top-tier services.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-8">

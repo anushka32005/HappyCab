@@ -101,7 +101,7 @@ const Fleet = () => {
                 </div>
 
                 {activePhoneIdx === idx ? (
-                  <a href="tel:+918740884974" className="w-full block text-center bg-secondary hover:bg-gray-800 text-white font-semibold py-3 rounded-xl transition-colors">
+                  <a href="tel:+919773860537" className="w-full block text-center bg-secondary hover:bg-gray-800 text-white font-semibold py-3 rounded-xl transition-colors">
                     +91 8740 884974
                   </a>
                 ) : (

@@ -38,7 +38,7 @@ const Hero = () => {
             
             <div className="flex flex-wrap gap-4">
               {showPhone ? (
-                <a href="tel:+918740884974" className="bg-primary hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-primary/50 flex items-center gap-2">
+                <a href="tel:+919773860537" className="bg-primary hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-primary/50 flex items-center gap-2">
                   +91 8740 884974
                 </a>
               ) : (
@@ -46,7 +46,7 @@ const Hero = () => {
                   Call Now
                 </button>
               )}
-              <a href="https://wa.me/918740884974" target="_blank" rel="noreferrer" className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-green-500/50 flex items-center gap-2">
+              <a href="https://wa.me/919773860537" target="_blank" rel="noreferrer" className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-green-500/50 flex items-center gap-2">
                 WhatsApp
               </a>
             </div>
