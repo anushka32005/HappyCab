@@ -6,8 +6,8 @@ const About = () => {
   const features = [
     {
       icon: <Clock className="w-8 h-8 text-primary" />,
-      title: "32+ Years Experience",
-      description: "Serving Kota since 1990s with a trusted track record of safe and timely journeys."
+      title: "7+ Years Experience",
+      description: "Serving Delhi since 2018 with a trusted track record of safe and timely journeys."
     },
     {
       icon: <ShieldCheck className="w-8 h-8 text-primary" />,
@@ -22,7 +22,7 @@ const About = () => {
     {
       icon: <MapPin className="w-8 h-8 text-primary" />,
       title: "Widespread Coverage",
-      description: "From local Kota trips to long outstation drops like Jaipur, Jodhpur & Udaipur."
+      description: "From local Delhi trips to long outstation drops like Uttarakhand, Jaipur, Udaipur, Punjab and more."
     }
   ];
 
@@ -62,10 +62,10 @@ const About = () => {
           >
             <h4 className="text-primary font-bold tracking-wider uppercase text-sm mb-2">About RideSure Cab</h4>
             <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6 leading-tight">
-              Your Most Trusted Travel Partner in Rajasthan
+              Your Most Trusted Travel Partner in Delhi
             </h2>
             <p className="text-gray-600 mb-8 text-lg leading-relaxed">
-              Based at 2-CH-31, Vigyan Nagar, Kota, RideSure Cab has been setting the standard for premium taxi rentals for over three decades. Whether you need a quick local drop or a comfortable outstation journey, we provide reliable, transparent, and top-tier services.
+              Based at East Delhi, Delhi, RideSure Cab has been setting the standard for premium taxi rentals for over years. Whether you need a quick local drop or a comfortable outstation journey, we provide reliable, transparent, and top-tier services.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-8">

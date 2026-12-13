@@ -5,7 +5,6 @@ import QuickLinks from '../components/QuickLinks';
 import About from '../components/About';
 import Services from '../components/Services';
 import Fleet from '../components/Fleet';
-import Reviews from '../components/Reviews';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
