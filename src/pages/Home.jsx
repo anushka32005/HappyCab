@@ -18,7 +18,6 @@ const Home = () => {
       <About />
       <Services />
       <Fleet />
-      <Reviews />
       <Contact />
       <Footer />
       <FloatingWhatsApp />
